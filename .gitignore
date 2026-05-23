@@ -1,0 +1,15 @@
+# Compiled files
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files (VS Code)
+.vscode/
+
+# Libraries (optional if large)
+*.jar
